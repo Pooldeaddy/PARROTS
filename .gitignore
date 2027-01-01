@@ -1,0 +1,22 @@
+# ── Private: old repos and server teardown ──────────────
+local/
+
+# ── Build artifacts ─────────────────────────────────────
+.build/
+macSpeaker.app/
+macSpeakerAudio.driver/
+Design/*.png
+
+# ── Third-party reference apps (copyrighted, do not ship) ─
+Signal Shifter.app/
+SoundSource.app/
+
+# ── macOS / editor cruft ────────────────────────────────
+.DS_Store
+*.swp
+*.icns.tmp
+xcuserdata/
+
+# Release artifacts (regenerable with ./release.sh)
+dist/
+.claude/
