@@ -9,8 +9,8 @@ cambio rápido de entrada/salida y **multi-salida simultánea**.
 **Gratuita.** Se distribuye solo por GitHub Releases (`Pooldeaddy/PARROTS`).
 
 **Desde 1.1 todo el audio va por *Core Audio process taps*.** No hay driver que instalar, no
-se pide micrófono y **no se toca el dispositivo por defecto**. El driver en C (`Driver/`) se
-mantiene solo para desinstalarlo en quien venga de 1.0.
+se pide micrófono y **no se toca el dispositivo por defecto**. El driver de la 1.0 ya no está en el
+repo; la app solo conserva el código para desinstalarlo en quien venga de esa versión.
 
 ## Comandos
 - **Compilar/chequear rápido:** `swift build`
@@ -27,11 +27,9 @@ mantiene solo para desinstalarlo en quien venga de 1.0.
 - **Developer ID:** `JOSE MANUEL MONTES MENDIA (39A739K44P)`; perfil de notarización
   `macspeaker-notary`. Bundle ID `com.pooldeaddy.macspeaker` — **no cambiarlo**: es la
   identidad TCC y el dominio de UserDefaults.
-- `coreaudiod` **no carga un driver sin firmar**. Ad-hoc vale para desarrollo.
 
 ## Arquitectura (no re-explorar)
 ```
-Driver/macSpeakerAudio.c      LEGADO (≤1.0). Ya no se compila ni se distribuye.
 Sources/macSpeaker/
   macSpeakerApp.swift         MenuBarExtra + AppDelegate (setup, updates)
   Audio/

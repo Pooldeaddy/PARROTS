@@ -4,7 +4,6 @@ local/
 # ── Build artifacts ─────────────────────────────────────
 .build/
 macSpeaker.app/
-macSpeakerAudio.driver/
 Design/*.png
 
 # ── Third-party reference apps (copyrighted, do not ship) ─

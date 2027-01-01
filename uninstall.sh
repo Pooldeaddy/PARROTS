@@ -1,5 +1,5 @@
 #!/bin/bash
-# Removes macSpeaker's audio driver from this Mac and restores normal audio.
+# Removes the audio driver that macSpeaker 1.0 installed (1.1+ has none).
 #   ./uninstall.sh
 set -euo pipefail
 
